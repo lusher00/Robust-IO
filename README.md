@@ -246,6 +246,7 @@ Rev A files stay as they were built; all new hardware work happens in
 | [assembly-top.pdf](hardware/rev-a/docs/assembly-top.pdf) | Assembly drawing with reference designators |
 | [board-top.png](hardware/rev-a/docs/board-top.png), [board-bottom.png](hardware/rev-a/docs/board-bottom.png), [board-angle.png](hardware/rev-a/docs/board-angle.png) | 3D renders |
 | [robust-io-revA-top.jpg](hardware/rev-a/docs/robust-io-revA-top.jpg), [robust-io-revA-top-board-only.jpg](hardware/rev-a/docs/robust-io-revA-top-board-only.jpg) | Photos of the assembled rev A board (composite of several exposures, rectified to the board outline) |
+| [photos/load-test-2026-12-24/](hardware/rev-a/docs/photos/load-test-2026-12-24/) | Load-test photos, 2026-12-24: bench setup, 8-resistor load bank, IR images of the board and the load bank |
 
 Regenerate with `bash hardware/rev-a/docs/make_docs.sh` after saving the schematic and board.
 
